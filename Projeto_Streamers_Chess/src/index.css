@@ -1,0 +1,35 @@
+:root {
+  --color-bg: #e8f5e9;
+  --color-bg-card: #ffffff;
+  --color-primary: #2e7d32;
+  --color-primary-muted: rgba(46, 125, 50, 0.25);
+  --color-live: #e53935;
+  --color-text: #1b2e1b;
+  --color-text-muted: #558b2f;
+
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
